@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Education | Dear, Izza</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <a href="index.html" class="logo">dear, izza<span>.</span></a>
+        <nav class="navbar">
+            <a href="index.html">Home</a>
+<a href="biodata.html">Biodata</a>
+<a href="experience.html">Experience</a>
+<a href="education.html" class="active">Education</a>
+<a href="family.html">Family</a>
+<a href="gallery.html">Gallery</a>
+<a href="favourites.html">Favourites</a>
+<a href="skills.html">My Growth</a>
+<a href="contact.html">Contact</a>
+        </nav>
+    </header>
+    <main class="page-main">
+        
+<section class="page-banner">
+    <p class="section-label">MY LEARNING JOURNEY</p>
+    <h1>Education</h1>
+    <p>A journey of learning, growing and discovering.</p>
+</section>
+
+<section class="content-card">
+    <p class="section-label">CURRENT STUDIES</p>
+    <h2>Universiti Teknologi MARA (UiTM)</h2>
+    <p class="date-label">Diploma in Information Management</p>
+    <p>My academic journey has introduced me to the field of information management, including the organisation, storage, retrieval and management of information and records.</p>
+    <p><strong>Campus:</strong> UiTM Cawangan Johor, Kampus Segamat</p>
+    <p><strong>Programme:</strong> Diploma in Information Management</p>
+    <p><strong>Study period:</strong> My educational journey from primary school to university.</p>
+</section>
+
+
+<section class="content-card">
+    <h2>My Educational Journey</h2>
+
+    <p><strong>Primary School — SR Cheras Baiduri</strong></p>
+    <p>I spent five years at SR Cheras Baiduri, where I began my primary education and built my early learning experiences.</p>
+
+    <p><strong>Primary School — SR Sungai Ramal Dalam, Bangi</strong></p>
+    <p>During Year 6, I transferred to SR Sungai Ramal Dalam in Bangi, where I completed my primary school journey.</p>
+
+    <p><strong>Secondary School — SMITI</strong></p>
+    <p>I continued my studies at Sekolah Menengah Integrasi Tahfiz Ilmuan (SMITI) for five years. This experience helped me grow academically and personally.</p>
+
+    <p><strong>University — Universiti Teknologi MARA (UiTM)</strong></p>
+    <p>After completing secondary school, I continued my education at UiTM Cawangan Johor, Kampus Segamat, where I am currently pursuing a Diploma in Information Management.</p>
+</section>
+
+<section class="content-card">
+    <h2>Subjects and Areas of Learning</h2>
+    <ol class="pretty-list">
+        <li>Information and records management</li>
+        <li>Library and information services</li>
+        <li>Cataloguing and classification</li>
+        <li>Information technology and web development</li>
+        <li>Communication and management</li>
+    </ol>
+</section>
+
+<section class="content-card">
+    <h2>My Academic Goals</h2>
+    <ul class="pretty-list">
+        <li>Continue improving my academic performance.</li>
+        <li>Develop practical and technical skills.</li>
+        <li>Gain more confidence in communication.</li>
+        <li>Apply the knowledge I have gained in future work.</li>
+    </ul>
+    <blockquote>“Education is not just about getting good results; it is also about becoming a better person.”</blockquote>
+</section>
+
+    </main>
+    <footer class="site-footer">
+        <p>Made with love ♡ by Izza Az Zahra</p>
+        <p class="footer-small">© 2026 Dear, Izza. All rights reserved.</p>
+        <p class="ownership">This website is created and owned by Izza Az Zahra for the IMD318 individual project.</p>
+    </footer>
+</body>
+</html>
